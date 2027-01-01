@@ -1,5 +1,14 @@
 # FluxDrop
 
+## English overview
+
+FluxDrop is a native file processing utility for macOS and Windows. It uses SwiftUI and AppKit on macOS and C# with WPF on Windows. Files are processed locally.
+
+[Project website](https://fluxdrop-ruby.vercel.app/) · [Development downloads](https://fluxdrop-ruby.vercel.app/descarga/)
+
+The Spanish documentation below includes build instructions and release status.
+
+
 Web pública: https://fluxdrop-ruby.vercel.app · [Descarga de desarrollo](https://fluxdrop-ruby.vercel.app/descarga/). macOS: firma ad hoc, sin notarización. Windows: instalador de desarrollo sin firma Authenticode. Cada sistema puede advertir o bloquear su apertura.
 
 Utilidad nativa para macOS y Windows que transforma archivos localmente. SwiftUI/AppKit en Mac y C#/WPF en Windows, con motores propios de cada plataforma y FFmpeg compilado desde fuentes fijadas. Web estática Astro/TypeScript; nunca recibe archivos.
