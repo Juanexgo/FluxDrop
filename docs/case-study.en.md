@@ -19,6 +19,8 @@ The platform-specific interfaces allow each desktop app to use its native window
 - [Project website](https://fluxdrop-ruby.vercel.app/)
 - [Development downloads](https://fluxdrop-ruby.vercel.app/descarga/)
 
+[Development installers · v0.4 prerelease](https://github.com/Juanexgo/FluxDrop-Releases/releases/tag/v0.4-installers)
+
 ## Outcome and current scope
 
 The repository contains the native applications and website. The screenshots show the Windows development build. The README and distribution documentation describe current platform limitations and release readiness.
