@@ -2,6 +2,8 @@
 
 [Engineering case study](docs/case-study.en.md) · [Visual walkthrough](docs/media/visual-walkthrough.mp4)
 
+[Development installers · v0.4 prerelease](https://github.com/Juanexgo/FluxDrop-Releases/releases/tag/v0.4-installers)
+
 ## Project overview
 
 FluxDrop is a native file processing utility for macOS and Windows. It provides a desktop interface for local file transformations, with platform-specific applications and a separate public website.
